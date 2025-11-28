@@ -1,0 +1,42 @@
+{% extends "predictor/base.html" %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <div class="text-center mb-5">
+            <h1 class="display-4 glow-text">Ask the Oracle</h1>
+            <p class="lead text-light opacity-75">Enter your question, feelings, or keywords…</p>
+        </div>
+
+        <div class="card p-5 shadow-lg">
+            <form method="post">
+                {% csrf_token %}
+                <textarea name="text" 
+                          class="form-control form-control-lg mb-4" 
+                          rows="6" 
+                          placeholder="feeling trapped, new love, money worries, betrayal, success..." 
+                          required>{{ request.POST.text }}</textarea>
+                <button type="submit" class="btn btn-primary btn-lg w-100">Reveal My Card</button>
+            </form>
+
+            {% if request.POST.text or prediction %}
+            <hr class="my-5 border-secondary">
+
+           
+
+            {% if prediction %}
+            <div class="text-center">
+                <div class="badge bg-gradient fs-3 px-5 py-3"
+                     style="background: linear-gradient(45deg, #8B5CF6, #EC4899);">
+                     Card name:
+                    {{ prediction }}
+                </div>
+                  <p class="fs-4 fst-italic text-light border-start border-4 border-purple ps-4">
+                    “{{ request.POST.text }}”
+                </p>
+            </div>
+            {% endif %}
+            {% endif %}
+        </div>
+    </div>
+</div>
+{% endblock %}
