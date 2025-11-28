@@ -1,4 +1,4 @@
-# Tarot Oracle AI ✨  
+# Tarot Oracle ✨  
 **A full-stack Tarot card predictor powered by Machine Learning, Django, Node.js + Redis**
 
 Ask any question or type any feeling — the Oracle instantly draws the perfect card from the 78 Major & Minor Arcana.
@@ -7,8 +7,6 @@ Live example:
 “feeling trapped, powerless, anxiety” → **Eight of Swords**  
 “new love, soulmate, butterflies” → **The Lovers** or **Two of Cups**  
 “money, legacy, family wealth” → **Ten of Pentacles**
-
-https://github.com/yourname/tarot-oracle-ai/assets/123456789/awesome-screenshot.png
 
 ### Features
 - Real-time predictions via Node.js backend
